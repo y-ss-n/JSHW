@@ -1,2 +1,2 @@
 document.getElementById("titel").style.color = "blue";
-document.getElementById("titel").textContent = "Hoi";
+document.getElementById("titel").textContent = "Hallo";
