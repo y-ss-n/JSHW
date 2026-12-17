@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opdracht 3</title>
+    <link rel="stylesheet" href="java14.css">
+</head>
+<body>
+    <h1 id="titel" onclick="kleuraanpassen()">Hoi</h1>
+    <button onclick="kleuraanpassen()">Klik hier</button>
+    <button onclick="kopen()">Koop product 60 euro</button>
+    <br>
+    <h1 id="getal">0</h1>
+    <button onclick="optellen()">+1</button>
+    <p id="saldo"></p>
+    <br>
+    <input type="number" id="getal1" placeholder="getal 1">
+    <input type="number" id="getal2" placeholder="getal 2">
+
+    <p>
+        <button onclick="Multiply()">x</button>
+        <button onclick="Minus()">-</button>
+        <button onclick="Sum()">+</button>
+        <button onclick="Divide()">/</button>
+    </p>
+
+    <h1 id="antwoord"></h1>
+
+    <br>
+    <button onclick="openen()">Open</button>
+
+    <div id="modal">
+        <h2>Hoe oud ben je?</h2>
+        <input type="number" id="leeftijd">
+        <button onclick="controleren()">Verifieren</button>
+    </div>
+    
+    <script src="java14.js"></script>
+</body>
+</html>
